@@ -27,7 +27,7 @@ A command-line sniffer that opens a raw socket and unpacks every packet header b
 </div>
 
 <p align="center">
-  <img src="screenshots/02_summary_40.png" alt="Capture and summary" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20200209.png" alt="Capture and summary" width="90%">
   <br><sub>The end of a 40-packet capture, followed by the summary.</sub>
 </p>
 
@@ -131,16 +131,16 @@ python Sniffer.py --mode simple --pcap out.pcap --csv out.csv
 The exported `out.pcap` was opened in Wireshark, which decoded the same traffic.
 
 <p align="center">
-  <img src="screenshots/07_export_summary.png" alt="Export run summary" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20201515.png" alt="Export run summary" width="90%">
   <br><sub>Summary of the 215-packet run, with both files saved.</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/08_wireshark_tcp.png" alt="Capture opened in Wireshark" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20202040.png" alt="Capture opened in Wireshark" width="90%">
   <br><sub>The exported capture in Wireshark, filtered to TCP.</sub>
 </p>
 
-More captures are shown under [Screenshots](#screenshots). The full analysis is in the [project report](report/Muhammad_Faizan_Ali_Network_Sniffer_Report.pdf).
+More captures are shown under [Screenshots](#screenshots).
 
 ---
 
@@ -156,32 +156,32 @@ More captures are shown under [Screenshots](#screenshots). The full analysis is 
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/01_capture_start.png" alt="Capture start" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20200135.png" alt="Capture start" width="90%">
   <br><sub>Starting a 40-packet capture: the packet-type legend and first 20 packets.</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/03_tcp_handshake.png" alt="TCP handshake" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20200249.png" alt="TCP handshake" width="90%">
   <br><sub>Connection requests followed by the first "Connection accepted" replies.</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/04_export_run.png" alt="Export run" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20200859.png" alt="Export run" width="90%">
   <br><sub>A run with <code>--pcap</code> and <code>--csv</code> export enabled.</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/05_export_packets.png" alt="Export run, packets 22 to 51" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20201003.png" alt="Export run, packets 22 to 51" width="90%">
   <br><sub>Packets 22 to 51: new connections, data transfer and UDP datagrams.</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/06_https_traffic.png" alt="HTTPS traffic" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20201104.png" alt="HTTPS traffic" width="90%">
   <br><sub>Packets 52 to 81: continuing HTTPS traffic on port 443.</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/09_wireshark_tls.png" alt="TLS handshake in Wireshark" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20202118.png" alt="TLS handshake in Wireshark" width="90%">
   <br><sub>Wireshark showing the TLS handshake, with the server name visible in the Client Hello.</sub>
 </p>
 
@@ -193,9 +193,7 @@ More captures are shown under [Screenshots](#screenshots). The full analysis is 
 Arch_Network_Sniffer/
 ├── Sniffer.py        # the sniffer
 ├── README.md
-├── requirements.txt
-├── report/           # project report (Word and PDF)
-└── screenshots/      # capture and verification screenshots
+└── Screenshot/       # capture and verification screenshots
 ```
 
 ---
