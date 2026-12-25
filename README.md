@@ -27,7 +27,7 @@ A command-line sniffer that opens a raw socket and unpacks every packet header b
 </div>
 
 <p align="center">
-  <img src="screenshots/03_summary_40.png" alt="Capture and summary" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20200209.png" alt="Capture and summary" width="90%">
   <br><sub>The end of a 40-packet capture, followed by the summary.</sub>
 </p>
 
@@ -41,6 +41,7 @@ A command-line sniffer that opens a raw socket and unpacks every packet header b
 - [Installation and Usage](#installation-and-usage)
 - [Results](#results)
 - [What the Traffic Revealed](#what-the-traffic-revealed)
+- [Screenshots](#screenshots)
 - [Repository Structure](#repository-structure)
 - [Ethical Note](#ethical-note)
 
@@ -63,7 +64,7 @@ Build a network sniffer in Python that captures live traffic and breaks each pac
 ## Features
 
 - Three views: detailed table, plain-English lines and a live dashboard
-- Decodes IPv4, TCP, UDP, ICMP, DNS and ARP (Ethernet and ARP on Linux only)
+- Decodes IPv4, TCP, UDP, ICMP and DNS; Ethernet, ARP and IPv6 identification on Linux only
 - Colour badge for each packet type
 - Filters by protocol, port or IP address
 - Optional hex/ASCII payload dump
@@ -130,16 +131,16 @@ python Sniffer.py --mode simple --pcap out.pcap --csv out.csv
 The exported `out.pcap` was opened in Wireshark, which decoded the same traffic.
 
 <p align="center">
-  <img src="screenshots/07_export_summary.png" alt="Export run summary" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20201515.png" alt="Export run summary" width="90%">
   <br><sub>Summary of the 215-packet run, with both files saved.</sub>
 </p>
 
 <p align="center">
-  <img src="screenshots/08_wireshark_tcp.png" alt="Capture opened in Wireshark" width="90%">
+  <img src="Screenshot/Screenshot%202026-11-14%20202040.png" alt="Capture opened in Wireshark" width="90%">
   <br><sub>The exported capture in Wireshark, filtered to TCP.</sub>
 </p>
 
-Full screenshots and analysis are in the `report/` folder.
+More captures are shown under [Screenshots](#screenshots).
 
 ---
 
@@ -152,14 +153,47 @@ Full screenshots and analysis are in the `report/` folder.
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="Screenshot/Screenshot%202026-11-14%20200135.png" alt="Capture start" width="90%">
+  <br><sub>Starting a 40-packet capture: the packet-type legend and first 20 packets.</sub>
+</p>
+
+<p align="center">
+  <img src="Screenshot/Screenshot%202026-11-14%20200249.png" alt="TCP handshake" width="90%">
+  <br><sub>Connection requests followed by the first "Connection accepted" replies.</sub>
+</p>
+
+<p align="center">
+  <img src="Screenshot/Screenshot%202026-11-14%20200859.png" alt="Export run" width="90%">
+  <br><sub>A run with <code>--pcap</code> and <code>--csv</code> export enabled.</sub>
+</p>
+
+<p align="center">
+  <img src="Screenshot/Screenshot%202026-11-14%20201003.png" alt="Export run, packets 22 to 51" width="90%">
+  <br><sub>Packets 22 to 51: new connections, data transfer and UDP datagrams.</sub>
+</p>
+
+<p align="center">
+  <img src="Screenshot/Screenshot%202026-11-14%20201104.png" alt="HTTPS traffic" width="90%">
+  <br><sub>Packets 52 to 81: continuing HTTPS traffic on port 443.</sub>
+</p>
+
+<p align="center">
+  <img src="Screenshot/Screenshot%202026-11-14%20202118.png" alt="TLS handshake in Wireshark" width="90%">
+  <br><sub>Wireshark showing the TLS handshake, with the server name visible in the Client Hello.</sub>
+</p>
+
+---
+
 ## Repository Structure
 
 ```
 Arch_Network_Sniffer/
 ├── Sniffer.py        # the sniffer
 ├── README.md
-├── report/           # project report
-└── screenshots/      # capture and verification screenshots
+└── Screenshot/       # capture and verification screenshots
 ```
 
 ---
